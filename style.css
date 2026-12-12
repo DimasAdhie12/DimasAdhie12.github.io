@@ -8,8 +8,197 @@ body {
   font-family: 'Inter', sans-serif;
 }
 
-/* =========================================================
-   AREA KREASI CSS TAMBAHAN
-   Kamu bebas menambahkan aturan CSS sendiri di bawah sini
-   (Contoh: efek smooth scroll, warna background kustom, dll)
-   ========================================================= */
+/* ---------- Teks gradient ---------- */
+.text-gradient {
+  background: linear-gradient(90deg, #818cf8, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Judul section ---------- */
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin: 0.6rem auto 0;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #6366f1, #d946ef);
+}
+
+/* ---------- Link navbar ---------- */
+.nav-link {
+  padding: 0.4rem 0.8rem;
+  border-radius: 9999px;
+  color: #94a3b8;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- Tombol ---------- */
+.btn-primary,
+.btn-outline {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(90deg, #6366f1, #a855f7);
+  box-shadow: 0 8px 24px -8px rgba(139, 92, 246, 0.7);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -8px rgba(139, 92, 246, 0.9);
+}
+.btn-outline {
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+}
+.btn-outline:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ---------- Kartu ---------- */
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 1.25rem;
+  backdrop-filter: blur(6px);
+}
+.project {
+  padding: 1rem;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.project:hover {
+  transform: translateY(-6px);
+  border-color: rgba(129, 140, 248, 0.6);
+  box-shadow: 0 20px 40px -20px rgba(99, 102, 241, 0.6);
+}
+
+/* ---------- Tag project dan chip skill ---------- */
+.tag {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  color: #c7d2fe;
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(129, 140, 248, 0.3);
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  color: #e2e8f0;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.chip:hover {
+  transform: translateY(-3px);
+  border-color: rgba(129, 140, 248, 0.6);
+}
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  display: inline-block;
+}
+
+/* ---------- Foto profil dengan bingkai gradient ---------- */
+.photo-frame {
+  padding: 4px;
+  border-radius: 1.8rem;
+  background: linear-gradient(135deg, #6366f1, #d946ef, #f472b6);
+  box-shadow: 0 0 60px -10px rgba(168, 85, 247, 0.6);
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ---------- Timeline pendidikan ---------- */
+.timeline {
+  position: relative;
+  padding-left: 1.75rem;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 0.35rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background: linear-gradient(#6366f1, #d946ef);
+  opacity: 0.5;
+}
+.timeline-item {
+  position: relative;
+}
+.timeline-dot {
+  position: absolute;
+  left: -1.75rem;
+  top: 1.4rem;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 9999px;
+  background: #a78bfa;
+  box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.25);
+}
+
+/* ---------- Animasi muncul saat scroll ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.show {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Kursor teks mengetik ---------- */
+.cursor {
+  color: #c084fc;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ---------- Cahaya latar bergerak pelan ---------- */
+.glow {
+  animation: float 12s ease-in-out infinite;
+}
+
+/* Hormati pengguna yang mematikan animasi di perangkatnya */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

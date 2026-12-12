@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dimas Adhie Nugroho — Portofolio</title>
+  <meta name="description" content="Portofolio Dimas Adhie Nugroho, mahasiswa D4 Teknologi Rekayasa Komputer Politeknik Negeri Semarang.">
 
   <!-- Tailwind CSS (Play CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -12,167 +13,185 @@
   <!-- Google Fonts (Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- File CSS Eksternal -->
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- TIPS KREASI: Ganti bg-white dan text-gray-800 sesuai tema warna favoritmu -->
+<body class="bg-slate-950 text-slate-300 antialiased">
 
-<body class="bg-white text-gray-800">
+  <!-- Latar belakang cahaya (dekorasi) -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div class="glow absolute -top-40 -left-40 h-96 w-96 rounded-full bg-indigo-600/30 blur-3xl"></div>
+    <div class="glow absolute top-1/3 -right-40 h-96 w-96 rounded-full bg-fuchsia-600/20 blur-3xl"></div>
+  </div>
 
   <!-- ==================== 1. NAVBAR ==================== -->
-  <header class="sticky top-0 z-50 bg-white border-b border-gray-300">
-    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-lg">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
 
-      <!-- Nama / Logo -->
-      <a href="#home" class="font-bold text-lg">Dimas Adhie Nugroho</a>
+      <a href="#home" class="font-extrabold text-lg text-white">
+        Dimas<span class="text-gradient">.</span>
+      </a>
 
-      <!-- Menu Navbar Mode Desktop -->
-      <nav class="hidden md:flex gap-6 text-sm">
-        <a href="#about" class="hover:underline">Tentang</a>
-        <a href="#experience" class="hover:underline">Pengalaman</a>
-        <a href="#skills" class="hover:underline">Skills</a>
-        <a href="#projects" class="hover:underline">Projects</a>
-        <a href="#contact" class="hover:underline">Kontak</a>
+      <!-- Menu Desktop -->
+      <nav class="hidden md:flex gap-1 text-sm">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Kontak</a>
       </nav>
 
-      <!-- Tombol Menu Navbar Mobile -->
-      <button id="menuBtn" class="md:hidden border border-gray-400 px-3 py-1 rounded text-sm">
+      <!-- Tombol Menu Mobile -->
+      <button id="menuBtn" class="md:hidden rounded-lg border border-white/15 px-3 py-1 text-sm text-white">
         ☰ Menu
       </button>
     </div>
 
-    <!-- Menu Navigasi Mobile (Muncul melayang di depan konten saat tombol diklik) -->
+    <!-- Menu Mobile -->
     <nav id="mobileMenu"
-      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-gray-50 border-y border-gray-300 shadow-md px-4 py-3 space-y-2 text-sm">
-      <a href="#about" class="block py-1">Tentang</a>
-      <a href="#experience" class="block py-1">Pengalaman</a>
-      <a href="#skills" class="block py-1">Skills</a>
-      <a href="#projects" class="block py-1">Projects</a>
-      <a href="#contact" class="block py-1">Kontak</a>
+      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-slate-900/95 backdrop-blur border-y border-white/10 px-4 py-3 space-y-1 text-sm">
+      <a href="#about" class="block py-2">Tentang</a>
+      <a href="#experience" class="block py-2">Pengalaman</a>
+      <a href="#skills" class="block py-2">Skills</a>
+      <a href="#projects" class="block py-2">Projects</a>
+      <a href="#contact" class="block py-2">Kontak</a>
     </nav>
   </header>
 
 
-  <!-- ==================== 2. HERO (PERKENALAN) ==================== -->
   <main>
-    <section id="home" class="max-w-4xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+    <!-- ==================== 2. HERO ==================== -->
+    <section id="home" class="max-w-5xl mx-auto px-4 pt-16 pb-20 md:pt-24 grid md:grid-cols-2 gap-12 items-center">
 
-      <!-- Teks Perkenalan -->
-      <div>
-        <p class="text-sm text-gray-500 mb-2">Halo, perkenalkan saya</p>
-        <h1 class="text-3xl md:text-4xl font-bold mb-3">Dimas Adhie Nugroho</h1>
-        <p class="text-gray-600 mb-6">
+      <div class="reveal">
+        <p class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-300 mb-5">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Halo, perkenalkan saya
+        </p>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-white leading-tight mb-3">
+          Dimas Adhie <span class="text-gradient">Nugroho</span>
+        </h1>
+        <p class="text-lg md:text-xl font-semibold text-slate-200 mb-5 h-8">
+          <span id="typing"></span><span class="cursor">|</span>
+        </p>
+        <p class="text-slate-400 leading-relaxed mb-8">
           Mahasiswa D4 Teknik Komputer dengan latar belakang SMK Rekayasa Perangkat Lunak. Tertarik pada pengembangan aplikasi mobile dengan Flutter dan desain UI/UX, serta memiliki pengalaman mengerjakan project menggunakan Python.
         </p>
 
-        <!-- Tombol Aksi (TIPS: Ganti bg-gray-800 ke warna favoritmu, misal bg-blue-600) -->
         <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="bg-gray-800 text-white px-4 py-2 rounded text-sm">
-            Lihat Project
-          </a>
-          <a href="assets/CV_LabibFauzi_Software_Workshop.pdf" target="_blank" rel="noopener noreferrer"
-            class="border border-gray-400 px-4 py-2 rounded text-sm">
+          <a href="#projects" class="btn-primary">Lihat Project</a>
+          <a href="assets/CV_Dimas.pdf" target="_blank" rel="noopener noreferrer" class="btn-outline">
             Buka CV
           </a>
         </div>
       </div>
 
-      <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
-      <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-gray-100 rounded-2xl overflow-hidden flex items-center justify-center">
-        <img src="assets/foto-cv.jpg" alt="Foto Profil" class="w-full h-full object-cover">
+      <!-- Foto Profil -->
+      <div class="reveal flex justify-center">
+        <div class="photo-frame w-60 sm:w-72 md:w-80 aspect-square">
+          <img src="assets/foto-cv.jpg" alt="Foto Dimas Adhie Nugroho" class="h-full w-full object-cover rounded-[1.4rem]">
+        </div>
       </div>
-
     </section>
-`
 
-    <!-- ==================== 3. TENTANG SAYA (ABOUT) ==================== -->
-    <section id="about" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
-        <p class="text-gray-600 leading-relaxed">
-          [Ceritakan lebih lengkap tentang dirimu di sini: asal kampus/sekolah, program studi, hobi, organisasi yang
-          diikuti, serta ketertarikanmu di dunia teknologi.]
+
+    <!-- ==================== 3. TENTANG SAYA ==================== -->
+    <section id="about" class="max-w-3xl mx-auto px-4 py-16">
+      <div class="reveal card p-8 md:p-10 text-center">
+        <h2 class="section-title">Tentang Saya</h2>
+        <p class="text-slate-400 leading-relaxed">
+          Saya mahasiswa D4 Teknologi Rekayasa Komputer di Politeknik Negeri Semarang yang menekuni perpaduan software dan hardware. Di sisi software saya berpengalaman dengan Python serta tertarik pada Flutter dan UI/UX. Di sisi hardware saya telah mengerjakan lengan robot, mobil line follower, dan sistem pemantau kelembapan tanah berbasis IoT. Saya ingin terus berkembang sebagai engineer yang mampu membangun sistem dari sensor sampai antarmuka.
         </p>
       </div>
     </section>
 
 
     <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ==================== -->
-    <section id="experience" class="max-w-3xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Pengalaman dan Pendidikan</h2>
+    <section id="experience" class="max-w-3xl mx-auto px-4 py-16">
+      <h2 class="section-title text-center reveal">Pengalaman dan Pendidikan</h2>
 
-      <div class="space-y-4">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
-        <!-- Item 1 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2024 - 2028</p>
-          <h3 class="font-semibold text-lg">Politeknik Negeri Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">Jurusan Teknik Elektro Program Studi D4 - Teknologi Rekayasa Komputer</p>
+      <div class="timeline mt-10 space-y-8">
+        <div class="reveal timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="card p-5">
+            <p class="text-xs font-semibold text-indigo-300">2024 - 2028</p>
+            <h3 class="font-bold text-lg text-white mt-1">Politeknik Negeri Semarang</h3>
+            <p class="text-sm text-slate-400 mt-1">Jurusan Teknik Elektro, Program Studi D4 - Teknologi Rekayasa Komputer</p>
+          </div>
         </div>
 
-        <!-- Item 2 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2021 - 2024</p>
-          <h3 class="font-semibold text-lg">SMK N 10 Semearang</h3>
-          <p class="text-sm text-gray-600 mt-1">Jurusan Rekayasa Perangkat Lunak</p>
+        <div class="reveal timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="card p-5">
+            <p class="text-xs font-semibold text-indigo-300">2021 - 2024</p>
+            <h3 class="font-bold text-lg text-white mt-1">SMK N 10 Semarang</h3>
+            <p class="text-sm text-slate-400 mt-1">Jurusan Rekayasa Perangkat Lunak</p>
+          </div>
         </div>
       </div>
     </section>
 
 
     <!-- ==================== 5. SKILLS ==================== -->
-    <section id="skills" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-6">Skills</h2>
+    <section id="skills" class="max-w-3xl mx-auto px-4 py-16 text-center">
+      <h2 class="section-title reveal">Skills</h2>
 
-        <!-- Daftar Badge Skill (copy-paste tag span untuk menambah skill) -->
-        <div class="flex flex-wrap justify-center gap-3">
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">HTML</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">CSS</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">JavaScript</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">Desain /
-            Lainnya</span>
-        </div>
+      <div class="reveal mt-8 flex flex-wrap justify-center gap-3">
+        <span class="chip"><i class="dot bg-orange-400"></i>HTML</span>
+        <span class="chip"><i class="dot bg-sky-400"></i>CSS</span>
+        <span class="chip"><i class="dot bg-yellow-300"></i>JavaScript</span>
+        <span class="chip"><i class="dot bg-cyan-300"></i>Tailwind CSS</span>
+        <span class="chip"><i class="dot bg-blue-400"></i>Python</span>
+        <span class="chip"><i class="dot bg-teal-300"></i>Flutter</span>
+        <span class="chip"><i class="dot bg-fuchsia-400"></i>UI/UX Design</span>
+        <span class="chip"><i class="dot bg-emerald-400"></i>IoT &amp; Robotika</span>
       </div>
     </section>
 
 
     <!-- ==================== 6. PROJECTS ==================== -->
-    <section id="projects" class="max-w-4xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Projects</h2>
+    <section id="projects" class="max-w-5xl mx-auto px-4 py-16">
+      <h2 class="section-title text-center reveal">Projects</h2>
 
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag article -->
-        <!-- Card Project 1 (Contoh sudah memakai tag img dari folder assets) -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
-            <img src="assets/arm-project.jpeg" alt="Gambar Project 1" class="w-full h-full object-cover">
+      <div class="mt-10 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+        <article class="reveal card project group">
+          <div class="overflow-hidden rounded-xl aspect-square">
+            <img src="assets/arm-project.jpeg" alt="Lengan robot dengan conveyor" loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
           </div>
-          <h3 class="font-semibold text-base mb-1">Arm Project</h3>
-          <p class="text-sm text-gray-600">Membuat tangan robot beserta conveyor</p>
+          <h3 class="font-bold text-white mt-4 mb-1">Arm Project</h3>
+          <p class="text-sm text-slate-400">Membuat tangan robot beserta conveyor.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="tag">Robotika</span><span class="tag">Mikrokontroler</span>
+          </div>
         </article>
 
-        <!-- Card Project 2 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div
-            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
-            <img src="assets/mobil-project.jpeg" alt="Gambar Project 2" class="w-full h-full object-cover">
+        <article class="reveal card project group">
+          <div class="overflow-hidden rounded-xl aspect-square">
+            <img src="assets/mobil-project.jpeg" alt="Mobil line follower" loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
           </div>
-          <h3 class="font-semibold text-base mb-1">Mobil Line Follower</h3>
-          <p class="text-sm text-gray-600">Membuat mobil line folloer</p>
+          <h3 class="font-bold text-white mt-4 mb-1">Mobil Line Follower</h3>
+          <p class="text-sm text-slate-400">Membuat mobil line follower.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="tag">Robotika</span><span class="tag">Sensor</span>
+          </div>
         </article>
 
-        <!-- Card Project 3 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div
-            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
-            <img src="assets/iot-project.jpeg" alt="Gambar Project 1" class="w-full h-full object-cover">
+        <article class="reveal card project group">
+          <div class="overflow-hidden rounded-xl aspect-square">
+            <img src="assets/iot-project.jpeg" alt="Sistem smart agriculture" loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
           </div>
-          <h3 class="font-semibold text-base mb-1">SmarT Agriculture</h3>
-          <p class="text-sm text-gray-600">Membuat sistem deteksi kelembapan suhu tanah</p>
+          <h3 class="font-bold text-white mt-4 mb-1">Smart Agriculture</h3>
+          <p class="text-sm text-slate-400">Membuat sistem deteksi kelembapan dan suhu tanah.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="tag">IoT</span><span class="tag">Sensor</span>
+          </div>
         </article>
 
       </div>
@@ -181,24 +200,29 @@
 
 
   <!-- ==================== 7. KONTAK & FOOTER ==================== -->
-  <footer id="contact" class="bg-gray-100 border-t border-gray-300 py-10 px-4 text-center">
-    <div class="max-w-3xl mx-auto">
-      <h2 class="text-xl font-bold mb-2">Kontak Saya</h2>
-      <p class="text-sm text-gray-600 mb-5">Jangan ragu menghubungi saya melalui tautan di bawah ini</p>
+  <footer id="contact" class="border-t border-white/10 mt-10 py-14 px-4 text-center">
+    <div class="max-w-3xl mx-auto reveal">
+      <h2 class="section-title">Kontak Saya</h2>
+      <p class="text-sm text-slate-400 mb-8">Jangan ragu menghubungi saya melalui tautan di bawah ini.</p>
 
-      <!-- Link Sosial Media / Kontak -->
-      <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6">
-        <a href="mailto:emailkamu@gmail.com" class="hover:underline">diamshadhiew@gmail.com</a>
-        <a href="https://wa.me/6281234567890" target="_blank" class="hover:underline">082137919518</a>
-        <a href="https://instagram.com/username_kamu" target="_blank" class="hover:underline">Bangdims22_</a>
-        <a href="https://github.com/username_kamu" target="_blank" class="hover:underline">DimasAdhie12</a>
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <a href="mailto:diamshadhiew@gmail.com" class="btn-outline">✉ diamshadhiew@gmail.com</a>
+        <a href="https://wa.me/6282137919518" target="_blank" rel="noopener noreferrer" class="btn-outline">WhatsApp</a>
+        <a href="https://instagram.com/Bangdims22_" target="_blank" rel="noopener noreferrer" class="btn-outline">Instagram</a>
+        <a href="https://github.com/DimasAdhie12" target="_blank" rel="noopener noreferrer" class="btn-outline">GitHub</a>
       </div>
 
-      <p class="text-xs text-gray-500">
-        © <span id="year">2025</span> Dimas Adhie Nugroho. Dibuat pada Training Basic Software PCC.
+      <p class="text-xs text-slate-500">
+        © <span id="year">2026</span> Dimas Adhie Nugroho. Dibuat pada Training Basic Software PCC.
       </p>
     </div>
   </footer>
+
+  <!-- Tombol kembali ke atas -->
+  <a href="#home" id="toTop" aria-label="Kembali ke atas"
+    class="fixed bottom-6 right-6 z-40 hidden h-11 w-11 items-center justify-center rounded-full bg-indigo-500 text-white shadow-lg shadow-indigo-500/30 transition hover:bg-indigo-400">
+    ↑
+  </a>
 
   <!-- File JavaScript Eksternal -->
   <script src="script.js"></script>
